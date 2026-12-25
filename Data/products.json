@@ -1,0 +1,122 @@
+[
+	{
+		"id": "milk",
+		"name": "Sữa tươi",
+		"english": "Milk",
+		"price": 20000,
+		"cost": 15000,
+		"stock": 7,
+		"category": "Đồ uống",
+		"unit": "hộp",
+		"color": "#64B5F6",
+		"badge": "SỮA"
+	},
+	{
+		"id": "bread",
+		"name": "Bánh mì",
+		"english": "Bread",
+		"price": 15000,
+		"cost": 10000,
+		"stock": 6,
+		"category": "Thực phẩm",
+		"unit": "ổ",
+		"color": "#FFB74D",
+		"badge": "BÁNH"
+	},
+	{
+		"id": "water",
+		"name": "Nước suối",
+		"english": "Water",
+		"price": 10000,
+		"cost": 6000,
+		"stock": 8,
+		"category": "Đồ uống",
+		"unit": "chai",
+		"color": "#4DD0E1",
+		"badge": "NƯỚC"
+	},
+	{
+		"id": "apple",
+		"name": "Táo đỏ",
+		"english": "Apple",
+		"price": 12000,
+		"cost": 8000,
+		"stock": 8,
+		"category": "Trái cây",
+		"unit": "quả",
+		"color": "#EF5350",
+		"badge": "TÁO"
+	},
+	{
+		"id": "juice",
+		"name": "Nước cam",
+		"english": "Orange Juice",
+		"price": 25000,
+		"cost": 18000,
+		"stock": 8,
+		"category": "Đồ uống",
+		"unit": "hộp",
+		"color": "#FF9800",
+		"badge": "CAM"
+	},
+	{
+		"id": "carrot",
+		"name": "Cà rốt",
+		"english": "Carrot",
+		"price": 8000,
+		"cost": 5000,
+		"stock": 7,
+		"category": "Rau củ",
+		"unit": "củ",
+		"color": "#FF7043",
+		"badge": "CÀ RỐT"
+	},
+	{
+		"id": "cheese",
+		"name": "Phô mai",
+		"english": "Cheese",
+		"price": 40000,
+		"cost": 30000,
+		"stock": 6,
+		"category": "Thực phẩm",
+		"unit": "miếng",
+		"color": "#FFD54F",
+		"badge": "PHÔ MAI"
+	},
+	{
+		"id": "rice",
+		"name": "Gạo thơm",
+		"english": "Rice",
+		"price": 30000,
+		"cost": 22000,
+		"stock": 6,
+		"category": "Thực phẩm",
+		"unit": "túi",
+		"color": "#D7CCC8",
+		"badge": "GẠO"
+	},
+	{
+		"id": "egg",
+		"name": "Trứng gà",
+		"english": "Eggs",
+		"price": 18000,
+		"cost": 12000,
+		"stock": 7,
+		"category": "Thực phẩm",
+		"unit": "vỉ",
+		"color": "#FFE0B2",
+		"badge": "TRỨNG"
+	},
+	{
+		"id": "fish",
+		"name": "Cá tươi",
+		"english": "Fresh Fish",
+		"price": 55000,
+		"cost": 40000,
+		"stock": 6,
+		"category": "Thực phẩm",
+		"unit": "con",
+		"color": "#81D4FA",
+		"badge": "CÁ"
+	}
+]

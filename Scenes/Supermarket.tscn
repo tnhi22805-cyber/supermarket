@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://cegj2htej716s"]
+
+[ext_resource type="Script" uid="uid://c7fg6lyp0eut1" path="res://Scripts/Supermarket.gd" id="1_super"]
+
+[node name="Supermarket" type="Node2D" unique_id=383597228]
+script = ExtResource("1_super")

@@ -1,0 +1,210 @@
+{
+	"day_1": [
+		{
+			"id": "d1_q1",
+			"day": 1,
+			"level": 1,
+			"zone": "checkout",
+			"type": "shopping_checkout",
+			"title": "Ngày 1 • Cấp 1: Đơn hàng đầu tiên",
+			"npc": "Cô Lan (Khách hàng)",
+			"description": "Khách cần mua các thực phẩm dưới đây. Lấy xong hãy đến Quầy Thanh Toán nhé!",
+			"items": {
+				"milk": 1,
+				"bread": 1,
+				"water": 1
+			},
+			"discount_percent": 0,
+			"customer_paid": 50000,
+			"reward_xp": 60,
+			"reward_money": 25000,
+			"hint": "Tổng = Sữa (20k) + Bánh mì (15k) + Nước suối (10k) = 45k. Tiền thừa = 50k - 45k."
+		},
+		{
+			"id": "d1_q2",
+			"day": 1,
+			"level": 2,
+			"zone": "checkout",
+			"type": "shopping_checkout",
+			"title": "Ngày 1 • Cấp 2: Bữa sáng tươi ngon",
+			"npc": "Chú Minh (Khách hàng)",
+			"description": "Chuẩn bị giúp chú Minh phần thực phẩm bữa sáng rồi mang ra Quầy Thanh Toán tính tiền.",
+			"items": {
+				"milk": 1,
+				"apple": 2,
+				"carrot": 1
+			},
+			"discount_percent": 0,
+			"customer_paid": 60000,
+			"reward_xp": 80,
+			"reward_money": 35000,
+			"hint": "1 Sữa (20k) + 2 Táo đỏ (24k) + 1 Cà rốt (8k) = 52k. Tiền thừa = 60k - 52k."
+		},
+		{
+			"id": "d1_q3",
+			"day": 1,
+			"level": 3,
+			"zone": "checkout",
+			"type": "shopping_checkout",
+			"title": "Ngày 1 • Cấp 3: Phiếu Giảm Giá 10%",
+			"npc": "Bạn Mai (Khách hàng)",
+			"description": "Mai có PHIẾU GIẢM GIÁ 10% cho cả đơn! Hãy lấy đủ hàng rồi tự tính tổng sau giảm tại Quầy Thanh Toán.",
+			"items": {
+				"milk": 1,
+				"rice": 1
+			},
+			"discount_percent": 10,
+			"customer_paid": 50000,
+			"reward_xp": 95,
+			"reward_money": 40000,
+			"hint": "Tạm tính = 20k + 30k = 50k. Giảm 10% = 5k → Tổng phải trả = 45k."
+		},
+		{
+			"id": "d1_q4",
+			"day": 1,
+			"level": 4,
+			"zone": "weighing",
+			"type": "weighing",
+			"title": "Ngày 1 • Cấp 4: Đóng túi táo đỏ",
+			"npc": "Bác Tư (Khách hàng)",
+			"description": "Quy ước: 1 quả táo đỏ = 250 g.\nBác Tư mua 6 quả táo (1,5 kg). Lấy đủ trên kệ, xếp ĐỀU vào 3 túi rồi mang ra Quầy Thanh Toán!",
+			"items": {
+				"apple": 6
+			},
+			"pack_icon": "bag",
+			"pack_item": "apple",
+			"num_containers": 3,
+			"items_per_container": 2,
+			"unit_weight_g": 250,
+			"container_label": "Túi",
+			"customer_paid": 100000,
+			"question": "Xếp ĐỀU 6 quả táo (mỗi quả 250 g) vào 3 túi để mỗi túi có khối lượng bằng nhau!",
+			"hint": "6 quả ÷ 3 túi = 2 quả mỗi túi (500 g mỗi túi). Khi tính tiền: 6 × 12k = 72k.",
+			"solution": "Bước 1: 6 ÷ 3 = 2 quả/túi (500 g/túi).\nBước 2: Ra Quầy Thanh Toán tính 6 × 12.000đ = 72.000đ.",
+			"reward_xp": 100,
+			"reward_money": 45000
+		},
+		{
+			"id": "d1_q5",
+			"day": 1,
+			"level": 5,
+			"zone": "inventory",
+			"type": "inventory",
+			"title": "Ngày 1 • Cấp 5: Kiểm kho Sữa tươi",
+			"npc": "Quản lý Hùng",
+			"description": "Đến Bàn Kiểm Kho (bên phải) để kiểm tra số hộp sữa tươi còn lại sau khi bán và nhập thêm.",
+			"question": "Trong kho có 35 hộp sữa. Đã bán 18 hộp, nhập thêm 20 hộp. Hỏi trong kho hiện có bao nhiêu hộp sữa?",
+			"answer": 37,
+			"unit_label": "hộp",
+			"hint": "Lấy 35 - 18 + 20.",
+			"solution": "Bước 1: 35 - 18 = 17 hộp.\nBước 2: 17 + 20 = 37 hộp.",
+			"reward_xp": 120,
+			"reward_money": 60000
+		}
+	],
+	"day_2": [
+		{
+			"id": "d2_q1",
+			"day": 2,
+			"level": 6,
+			"zone": "checkout",
+			"type": "shopping_checkout",
+			"title": "Ngày 2 • Cấp 6: Giỏ hàng buổi sáng",
+			"npc": "Cô Hoa (Khách hàng)",
+			"description": "Ngày mới bắt đầu! Hãy lấy đủ đồ cho cô Hoa rồi mang ra Quầy Thanh Toán tính tiền.",
+			"items": {
+				"egg": 2,
+				"bread": 1,
+				"water": 1
+			},
+			"discount_percent": 0,
+			"customer_paid": 70000,
+			"reward_xp": 75,
+			"reward_money": 30000,
+			"hint": "2 Trứng (36k) + 1 Bánh mì (15k) + 1 Nước suối (10k) = 61k. Tiền thừa = 70k - 61k."
+		},
+		{
+			"id": "d2_q2",
+			"day": 2,
+			"level": 7,
+			"zone": "checkout",
+			"type": "shopping_checkout",
+			"title": "Ngày 2 • Cấp 7: Thực đơn bữa trưa",
+			"npc": "Anh Khoa (Khách hàng)",
+			"description": "Chuẩn bị thực phẩm bữa trưa cho anh Khoa rồi mang ra Quầy Thanh Toán nhé!",
+			"items": {
+				"fish": 1,
+				"carrot": 2,
+				"rice": 1
+			},
+			"discount_percent": 0,
+			"customer_paid": 120000,
+			"reward_xp": 95,
+			"reward_money": 40000,
+			"hint": "1 Cá (55k) + 2 Cà rốt (16k) + 1 Gạo (30k) = 101k. Tiền thừa = 120k - 101k."
+		},
+		{
+			"id": "d2_q3",
+			"day": 2,
+			"level": 8,
+			"zone": "checkout",
+			"type": "shopping_checkout",
+			"title": "Ngày 2 • Cấp 8: Phiếu Giảm Giá 20%",
+			"npc": "Bạn Nam (Khách hàng)",
+			"description": "Nam cầm PHIẾU GIẢM GIÁ 20%! Lấy đủ thực phẩm rồi tự tính tổng sau giảm tại Quầy Thanh Toán.",
+			"items": {
+				"cheese": 1,
+				"juice": 1,
+				"milk": 1,
+				"bread": 1
+			},
+			"discount_percent": 20,
+			"customer_paid": 100000,
+			"reward_xp": 115,
+			"reward_money": 50000,
+			"hint": "Tạm tính = 40k + 25k + 20k + 15k = 100k. Giảm 20% = 20k → Tổng phải trả = 80k."
+		},
+		{
+			"id": "d2_q4",
+			"day": 2,
+			"level": 9,
+			"zone": "weighing",
+			"type": "weighing",
+			"title": "Ngày 2 • Cấp 9: Đóng thùng nước cam",
+			"npc": "Chị Linh (Khách hàng)",
+			"description": "Chị Linh mua 6 hộp nước cam. Lấy đủ 6 hộp trên kệ, xếp ĐỀU vào 2 thùng to rồi mang ra Quầy Thanh Toán!",
+			"items": {
+				"juice": 6
+			},
+			"pack_icon": "box",
+			"pack_item": "juice",
+			"num_containers": 2,
+			"items_per_container": 3,
+			"unit_weight_g": 0,
+			"container_label": "Thùng",
+			"customer_paid": 200000,
+			"question": "Xếp ĐỀU 6 hộp nước cam vào 2 thùng to để giao cho khách!",
+			"hint": "6 ÷ 2 = 3 hộp mỗi thùng. Khi tính tiền: 6 × 25k = 150k.",
+			"solution": "Bước 1: 6 ÷ 2 = 3 hộp/thùng.\nBước 2: Ra Quầy Thanh Toán tính 6 × 25.000đ = 150.000đ.",
+			"reward_xp": 120,
+			"reward_money": 55000
+		},
+		{
+			"id": "d2_q5",
+			"day": 2,
+			"level": 10,
+			"zone": "inventory",
+			"type": "inventory",
+			"title": "Ngày 2 • Cấp 10: Kiểm kho Trứng gà",
+			"npc": "Quản lý Hùng",
+			"description": "Đến Bàn Kiểm Kho để kiểm tra số vỉ trứng gà cuối ngày 2 và chốt doanh thu siêu thị!",
+			"question": "Trong kho có 42 vỉ trứng. Đã bán 15 vỉ, nhập thêm 18 vỉ. Hỏi trong kho hiện có bao nhiêu vỉ trứng?",
+			"answer": 45,
+			"unit_label": "vỉ",
+			"hint": "Lấy 42 - 15 + 18.",
+			"solution": "Bước 1: 42 - 15 = 27 vỉ.\nBước 2: 27 + 18 = 45 vỉ.",
+			"reward_xp": 150,
+			"reward_money": 80000
+		}
+	]
+}
