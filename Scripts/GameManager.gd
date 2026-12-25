@@ -187,7 +187,7 @@ func record_sale(sold_items: Dictionary, revenue: int) -> void:
 	day_sales_revenue += revenue
 	total_revenue += revenue
 	if not low_names.is_empty():
-		show_toast("BÁO ĐỘNG KHO (≤5): " + ", ".join(low_names) + " — Hãy nhập thêm ở Bàn Kiểm Kho!", true)
+		show_toast("BÁO ĐỘNG KHO (<=5): " + ", ".join(low_names) + " — Hãy nhập thêm ở Bàn Kiểm Kho!", true)
 	state_changed.emit()
 
 func restock_product(product_id: String, qty: int) -> Dictionary:

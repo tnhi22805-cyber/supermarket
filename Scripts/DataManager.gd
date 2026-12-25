@@ -144,7 +144,7 @@ func _generate_quests_for_day(day_num: int) -> Array:
 		"customer_paid": paid3,
 		"reward_xp": 95 + day_num * 5,
 		"reward_money": 40000 + day_num * 5000,
-		"hint": "Tạm tính = %s. Giảm %d%% = %s → Phải trả = %s." % [format_vnd(raw3), disc, format_vnd(disc_amt), format_vnd(final3)]
+		"hint": "Tạm tính = %s. Giảm %d%% = %s => Phải trả = %s." % [format_vnd(raw3), disc, format_vnd(disc_amt), format_vnd(final3)]
 	})
 
 	# Cấp 4: Đóng túi táo đỏ hoặc đóng thùng nước cam

@@ -179,7 +179,7 @@ func _refresh_stock_list() -> void:
 
 		var info_txt := "%s (Còn: %d %s)" % [p["name"], stock, p["unit"]]
 		if queued > 0:
-			info_txt += "  →  Sẽ nhập +%d" % queued
+			info_txt += "  =>  Sẽ nhập +%d" % queued
 		var nm := UIThemeHelper.make_label(info_txt, 14, Color("#2E7D32") if queued > 0 else (Color("#C62828") if stock <= 5 else Color("#2B1B17")), HORIZONTAL_ALIGNMENT_LEFT, false)
 		nm.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 		hbox.add_child(nm)

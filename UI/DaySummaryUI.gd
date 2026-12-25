@@ -53,7 +53,7 @@ func _build_ui() -> void:
 	)
 	btns.add_child(btn_menu)
 
-	_btn_primary = UIThemeHelper.make_button("Bắt đầu Ngày 2 →", Color("#2E7D32"), 16)
+	_btn_primary = UIThemeHelper.make_button("Bắt đầu Ngày 2 >>", Color("#2E7D32"), 16)
 	_btn_primary.pressed.connect(func():
 		visible = false
 		GameManager.set_ui_open(false)
@@ -73,11 +73,11 @@ func open_summary(summary: Dictionary) -> void:
 		"Doanh thu bán hàng:   +%s\n" % DataManager.format_vnd(int(summary.get("sales", 0))) +
 		"Thưởng hoàn thành:    +%s\n" % DataManager.format_vnd(int(summary.get("bonus", 0))) +
 		"Chi phí nhập kho:     -%s\n" % DataManager.format_vnd(int(summary.get("restock_cost", 0))) +
-		"──────────────────────────\n" +
+		"--------------------------\n" +
 		"Lợi nhuận ròng hôm nay: %s\n" % DataManager.format_vnd(int(summary.get("net", 0))) +
 		"Quỹ siêu thị hiện có:   %s" % DataManager.format_vnd(int(summary.get("balance", 0))) +
 		extra
 	)
-	_btn_primary.text = "Chơi lại từ đầu" if _is_final else ("Bắt đầu Ngày %d →" % (day_num + 1))
+	_btn_primary.text = "Chơi lại từ đầu" if _is_final else ("Bắt đầu Ngày %d >>" % (day_num + 1))
 	visible = true
 	GameManager.set_ui_open(true)

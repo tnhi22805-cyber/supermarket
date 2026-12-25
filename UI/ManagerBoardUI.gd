@@ -61,7 +61,7 @@ func open_board() -> void:
 
 func _refresh() -> void:
 	var low_cnt := DataManager.get_low_stock_count(5)
-	_lbl_summary.text = "Khách đã phục vụ: %d   |   Doanh thu: %s   |   Kệ sắp hết (≤5): %d" % [
+	_lbl_summary.text = "Khách đã phục vụ: %d   |   Doanh thu: %s   |   Kệ sắp hết (<=5): %d" % [
 		GameManager.customers_served,
 		DataManager.format_vnd(GameManager.total_revenue),
 		low_cnt

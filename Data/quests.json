@@ -57,7 +57,7 @@
 			"customer_paid": 50000,
 			"reward_xp": 95,
 			"reward_money": 40000,
-			"hint": "Tạm tính = 20k + 30k = 50k. Giảm 10% = 5k → Tổng phải trả = 45k."
+			"hint": "Tạm tính = 20k + 30k = 50k. Giảm 10% = 5k => Tổng phải trả = 45k."
 		},
 		{
 			"id": "d1_q4",
@@ -162,7 +162,7 @@
 			"customer_paid": 100000,
 			"reward_xp": 115,
 			"reward_money": 50000,
-			"hint": "Tạm tính = 40k + 25k + 20k + 15k = 100k. Giảm 20% = 20k → Tổng phải trả = 80k."
+			"hint": "Tạm tính = 40k + 25k + 20k + 15k = 100k. Giảm 20% = 20k => Tổng phải trả = 80k."
 		},
 		{
 			"id": "d2_q4",
