@@ -93,7 +93,7 @@ func _refresh() -> void:
 		hbox.add_child(lbl)
 
 		if claimed:
-			var l_done := UIThemeHelper.make_label("Đã nhận ✓", 14, Color("#2E7D32"), HORIZONTAL_ALIGNMENT_RIGHT, false)
+			var l_done := UIThemeHelper.make_label("Đã nhận", 14, Color("#2E7D32"), HORIZONTAL_ALIGNMENT_RIGHT, false)
 			hbox.add_child(l_done)
 		elif done:
 			var tid: String = t["id"]

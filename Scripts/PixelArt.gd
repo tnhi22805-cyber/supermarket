@@ -59,6 +59,12 @@ const PRODUCT_PALETTES := {
 	},
 	"box": {
 		"o": "#2B1B17", "l": "#E6C193", "m": "#C8955E", "d": "#966535", "t": "#F7E5C8", "b": "#2E7D32"
+	},
+	"star_on": {
+		"o": "#5C3317", "y": "#FFD43B", "h": "#FFF3A8", "d": "#E69500"
+	},
+	"star_off": {
+		"o": "#6E6259", "g": "#DED7CC", "h": "#EFEAE1", "d": "#BEB5A8"
 	}
 }
 
@@ -276,6 +282,42 @@ const PRODUCT_GRIDS := {
 		"..oooooooooooo..",
 		"................",
 		"................",
+		"................",
+		"................"
+	],
+	"star_on": [
+		".......oo.......",
+		"......ohyo......",
+		"......ohyo......",
+		".....ohyyyo.....",
+		".oooohyyyyyoooo.",
+		"oyhhyyyyyyyyyyoo",
+		".oyhyyyyyyyyddo.",
+		"..oyyyyyyyyyddo.",
+		"...oyyyyyyyddo..",
+		"...oyyyddyyyoo..",
+		"..oyyyo..odddo..",
+		"..oyyo....oddo..",
+		".oyyo......oddo.",
+		".ooo........ooo.",
+		"................",
+		"................"
+	],
+	"star_off": [
+		".......oo.......",
+		"......ohgo......",
+		"......ohgo......",
+		".....ohgggo.....",
+		".oooohgggggoooo.",
+		"oghhggggggggggoo",
+		".oghggggggggddo.",
+		"..ogggggggggddo.",
+		"...ogggggggddo..",
+		"...ogggddgggoo..",
+		"..ogggo..odddo..",
+		"..oggo....oddo..",
+		".oggo......oddo.",
+		".ooo........ooo.",
 		"................",
 		"................"
 	]
